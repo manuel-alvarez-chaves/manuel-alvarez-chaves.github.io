@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Manuel Álvarez Chaves's personal academic website, built on the [Academic Pages](https://academicpages.github.io/) Jekyll template (itself a fork of Minimal Mistakes). It deploys to GitHub Pages (`manuel-alvarez-chaves.github.io`) automatically when `master` is pushed. There's no separate build or deploy step and no test suite.
 
+The last review of the website with Claude was on Oct 30, 2026. Manuel keeps a list of pending content updates (CV, About page, and so on) in `TODO.md`. It's excluded from the build in `_config.yml`. When working on the site, check it and tick off items as they're completed.
+
 ## Commands
 
 ```bash

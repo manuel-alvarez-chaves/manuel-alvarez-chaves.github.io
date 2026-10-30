@@ -185,6 +185,7 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - TODO.md
   - vendor
 keep_files:
   - .git
