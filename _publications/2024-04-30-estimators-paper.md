@@ -1,7 +1,7 @@
 ---
 title: "On the Accurate Estimation of Information-Theoretic Quantities from Multi-Dimensional Sample Data"
 collection: publications
-category: artciles
+category: manuscripts
 permalink: /publication/2024-04-30-estimators-paper
 excerpt: 'Non-parametric methods in Information Theory'
 date: 2024-04-30
